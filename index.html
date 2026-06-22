@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syst</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <nav>
+        <button class="login-btn">Login</button>
+        <button class="admin-btn">Admin</button>
+        <button class="cashier-btn">Cashier</button>
+        <button class="store-btn">Store</button>
+        <button class="logout-btn">Logout</button>
+
+    </nav>
+
+    <div class="login-section">
+        <input class="user-name" type="text" placeholder="Enter User Name">
+        <input class="password" type="password" placeholder="Enter Password">
+        <button class="login-web"> login </button>
+    </div>
+
+    <div class="admin">
+        <h1>Admin</h1>
+
+        <form>
+            <input class="product-name" type="text" placeholder="Product Name">
+            <input class="product-price" type="number" placeholder="Product Price">
+            <input class="product-quantity" type="number" placeholder="Product Quantity">
+            <input class="total-money" type="text" placeholder="Total Money" readonly> 
+        </form>
+        <button class="add-product">Add Product</button>
+
+        <div class="container-product">
+
+        </div>
+
+        <p class="check-empty"></p>
+
+    </div>
+
+    <div class="cashier">
+        <h1>Cashier</h1>
+
+        <input class="discount" type="number" placeholder="Enter Discount">
+
+        <div class="container-cashire">
+
+        </div>
+
+        <div class="cart"></div>
+    
+        <div class="empty"></div>
+
+        <div class="all-price"></div>
+
+    </div>
+
+    
+    <div class="store">
+        <h1>Store</h1>
+    
+        <table border="1" width="50%">
+            <thead>
+                <tr>
+                    <th>Product Name</th>
+                    <th>Product Quantity</th>
+                    <th>Prices</th>
+                </tr>
+            </thead>
+
+            <tbody class="table-store"></tbody>
+        </table>
+
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
